@@ -1,0 +1,8 @@
+.venv/
+.uv-cache/
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3
+staticfiles/
+media/

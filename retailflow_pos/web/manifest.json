@@ -1,0 +1,11 @@
+{
+  "name": "RetailFlow POS",
+  "short_name": "RetailFlow",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F2942",
+  "description": "Point of Sale & Inventory Management System",
+  "orientation": "any",
+  "prefer_related_applications": false
+}

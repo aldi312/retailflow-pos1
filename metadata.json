@@ -1,0 +1,6 @@
+{
+  "name": "RetailFlow POS",
+  "description": "Commercial Point of Sale and Inventory Management System preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

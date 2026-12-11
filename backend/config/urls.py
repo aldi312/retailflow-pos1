@@ -1,0 +1,16 @@
+from django.contrib import admin
+from django.conf import settings
+from django.http import Http404
+from django.urls import include, path, re_path
+from django.views.static import serve
+
+urlpatterns = [path("admin/", admin.site.urls), path("api/v1/", include("api.urls"))]
+
+
+def serve_local_media(request, path):
+    if not settings.DEBUG:
+        raise Http404
+    return serve(request, path, document_root=settings.MEDIA_ROOT)
+
+
+urlpatterns += [re_path(r"^media/(?P<path>.*)$", serve_local_media, name="local-media")]
